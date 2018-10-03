@@ -1,3 +1,9 @@
+# Research
+
+## Invention
+
+### Ships - Frigate
+
 | Datacores | Merlin | Incursus | Bantam | Rifter | Venture | Imicus |
 | ----------- | ---- | -------- | ------- | ----- | ------- | ------ |
 | Mechanical Engineering | X | X |   | X |   |   |
